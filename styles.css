@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f3f3;
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: #6ec1ff;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.contenedor-header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 5px 0;
+  color: black;
+  font-size: 1.2rem;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.imagen-principal {
+  background-image: url("img/sanpa.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 90vh;
+  position: relative;
+  margin-top: 70px;
+}
+
+.texto-imagen {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 20px;
+  max-width: 350px;
+  border-radius: 8px;
+}
+
+.titulo-seccion {
+  background-color: #3a91d8;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 1.5em;
+  margin-top: 0;
+}
+
+.texto-descripcion {
+  text-align: center;
+  margin: 20px auto 0 auto;
+  font-weight: bold;
+  color: #333;
+  width: 80%;
+}
+
+.contenido-seccion {
+  background-color: black;
+  color: white;
+  padding: 50px;
+  text-align: justify;
+}
+
+.grid-cursos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background-color: #1c1c1c;
+}
+
+.curso {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.curso p {
+  margin: 0 0 10px 0;
+}
+
+.icono i {
+  color: #6ec1ff;
+  font-size: 24px;
+}
+
+.imagen-intermedia {
+  background-image: url("img/admin.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 80vh;
+}
+
+footer {
+  background-color: #6ec1ff;
+  text-align: center;
+  padding: 20px;
+}
+
+.boton-ucsp {
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  padding: 10px 30px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.boton-ucsp:hover {
+  background-color: blue;
+}
